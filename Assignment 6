@@ -1,0 +1,102 @@
+Method Overloading -
+Method Overloading allows a class to have multiple methods with the same name but different parameters, enabling compile-time (static) polymorphism.
+Methods can share the same name if their parameter lists differ.
+Cannot overload by return type alone; parameters must differ.
+The compiler chooses the most specific match when multiple methods could apply.
+
+package learning;
+
+		class Calculator  {
+			
+			void add (int a , int b)  {
+				
+				System.out.println("Sum of two numbers : " + (a + b));
+			}
+			
+			void add (int a, int b, int c)  {
+			
+				System.out.println("Sum of three numbers : " + (a + b + c));			
+			}
+			
+			void add (double a, double b)   {
+				
+				System.out.println("Sum of doubles : " + (a + b));
+			}
+			
+		}
+
+		public class Method_overloading {
+
+			public static void main(String[] args) {
+				
+				Calculator c = new Calculator ();
+				c.add (45,67);
+				c.add(75,42,2);
+				c.add (4.5, 9.8);
+	}
+
+}
+
+Method Overrider -
+When a subclass provides a specific implementation for a method that is already defined in its parent class, it is called method overriding.  The overriding method in the subclass must have the same name, parameters, and return type as the method in the parent class.
+
+package learning;
+
+class Animal  {
+	
+	void sound ()  {
+		
+		System.out.println("Animals make sound");
+	}
+}
+
+class Dog extends Animal   {
+	
+	@Override 
+	void sound ()  {
+		System.out.println("Dog barks");
+	}
+}
+
+public class Method_Overriding {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		Animal a = new Dog();
+
+	}
+
+}
+
+
+Inheritance in Java is a core principle of object-oriented programming (OOP) that allows a class to acquire the properties (fields) and behaviors (methods) of another class. This mechanism promotes code reusability and establishes an "is-a" relationship between classes.
+
+package learning;
+
+class vehicle  {
+	
+	void start ()  { 
+		System.out.println("Vehicle is starting...");
+	}
+}
+
+class Car extends vehicle  {
+	
+	void drive ()   {
+		System.out.println("Car is being  driven");
+	}
+}
+public class Inheritance {
+
+	public static void main(String[] args) {
+		Car c = new Car ();
+		c.start();
+		c.drive();
+
+	}
+
+}
+Java supports Constructor Overloading in addition to overloading methods. In Java, overloaded constructor is called based on the parameters specified when a new is executed. 
+
+
